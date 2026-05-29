@@ -6,21 +6,25 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
-@Table(name = "books")
+@Table(name = "hotwheels")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Book {
+public class Hotwheel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String title;
+    private String model;
 
-    private String author;
+    private String collection;
 
-    private String category;
+    private Integer year;
 
-    private Integer quantity;
+    @Enumerated(EnumType.STRING)
+    private Condition condition;
+
+    private Boolean isDeleted = false;
 }
+

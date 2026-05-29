@@ -1,8 +1,4 @@
 package com.example.miniproject.exception;
 
-public class BookNotFoundException extends RuntimeException {
+// This file is deprecated - use HotwheelNotFoundException.java instead
 
-    public BookNotFoundException(String message) {
-        super(message);
-    }
-}

@@ -10,7 +10,7 @@ import java.util.Arrays;
 @Aspect
 @Component
 @Slf4j
-public class BookServiceAspect {
+public class HotwheelServiceAspect {
 
     @Pointcut("execution(* com.example.miniproject.service.impl.*.*(..))")
     public void serviceMethods() {}
@@ -39,3 +39,4 @@ public class BookServiceAspect {
         log.error("Message: {}", ex.getMessage());
     }
 }
+
